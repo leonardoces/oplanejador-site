@@ -34,7 +34,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600&display=swap" />
 <link rel="stylesheet" href="assets/style.css" />
 </head>
-<body>
+<body class="lancamento-ativo">
 
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
 
@@ -42,7 +42,7 @@
   <div>Rascunho para revisão (S04.15) · itens marcados como pendentes serão ocultados na versão pública · não indexar</div>
 </div>
 
-<header class="topo">
+<header class="topo" inert aria-hidden="true">
   <div class="faixa topo-in">
     <a class="marca" href="#inicio" aria-label="oPlanejador, com Leonardo Ces">
       <span class="marca-nome">oPlanejador</span>
@@ -59,7 +59,7 @@
   </div>
 </header>
 
-<main id="conteudo">
+<main id="conteudo" inert aria-hidden="true">
 
 <!-- ABERTURA -->
 <section class="faixa inicio" id="inicio">
@@ -269,7 +269,7 @@
 
 </main>
 
-<footer class="rodape">
+<footer class="rodape" inert aria-hidden="true">
   <div class="faixa rodape-in">
     <div class="rodape-topo">
       <div class="marca marca-rodape">
@@ -285,6 +285,33 @@
     </div>
   </div>
 </footer>
+
+
+<!-- EM BREVE (10/12/2026, pedido de Leonardo): camada sobre o site real ate o lancamento.
+     Para retirar: apagar este bloco, a classe "lancamento-ativo" do <body> e os atributos
+     inert/aria-hidden do <header>, <main> e <footer>. -->
+<div class="lancamento" role="dialog" aria-modal="true" aria-labelledby="lancamento-titulo">
+  <div class="lancamento-cartao">
+    <span class="marca-nome lancamento-marca">oPlanejador</span>
+    <span class="marca-traco lancamento-traco" aria-hidden="true"><span class="marca-ponto"></span><span class="marca-linha"></span></span>
+    <p class="lancamento-sobre">Em construção</p>
+    <h1 id="lancamento-titulo">O oPlanejador.com está sendo planejado.</h1>
+    <p class="lancamento-data">Lançamento em <strong>15 de janeiro de 2027</strong>.</p>
+    <p class="lancamento-texto">Enquanto isso, receba as novidades do lançamento por e-mail e acompanhe pelos canais.</p>
+    <form class="lancamento-news" action="https://leonardos-newsletter-a4507d.beehiiv.com/subscribe" method="get" target="_blank" rel="noopener">
+      <label for="lancamento-email">Newsletter do oPlanejador</label>
+      <div class="lancamento-news-linha">
+        <input id="lancamento-email" name="email" type="email" placeholder="seu@email.com" required autocomplete="email" />
+        <button class="botao botao-principal" type="submit">Quero receber</button>
+      </div>
+    </form>
+    <div class="lancamento-acoes">
+      <a class="botao botao-contorno" href="https://www.youtube.com/@oplanejador360?sub_confirmation=1" target="_blank" rel="noopener">Inscrever-se no YouTube</a>
+      <a class="botao botao-contorno" href="https://www.instagram.com/leonardoces" target="_blank" rel="noopener">Seguir no Instagram</a>
+    </div>
+    <p class="lancamento-contato">Contato: <a href="mailto:leonardo@oplanejador.com">leonardo@oplanejador.com</a></p>
+  </div>
+</div>
 
 <script src="assets/config.js"></script>
 <script src="assets/app.js"></script>
