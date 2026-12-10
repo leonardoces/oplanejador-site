@@ -320,3 +320,32 @@ picture{display:contents}
   .rodape-base{flex-direction:column;gap:10px}
   .rodape-topo{gap:24px}
 }
+
+
+/* ============================================================
+   EM BREVE — camada sobre o site ate o lancamento (15/01/2027)
+   ============================================================ */
+body.lancamento-ativo{overflow:hidden}
+body.lancamento-ativo .topo,
+body.lancamento-ativo main,
+body.lancamento-ativo footer{filter:blur(6px);opacity:.35;pointer-events:none;user-select:none}
+.lancamento{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;
+  padding:var(--gutter);background:rgba(246,241,231,.72)}
+.lancamento-cartao{max-width:560px;width:100%;background:var(--branco-papel);border:1px solid var(--borda);
+  padding:clamp(28px,5vw,56px);text-align:left;box-shadow:0 24px 60px rgba(30,43,77,.12)}
+.lancamento-marca{font-family:var(--serifa);font-size:28px;color:var(--tinta)}
+.lancamento-traco{display:flex;align-items:center;margin:6px 0 28px;width:160px}
+.lancamento-sobre{font-family:var(--sans);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--couro);margin:0 0 12px}
+.lancamento h1{font-family:var(--serifa);font-weight:400;font-size:clamp(28px,4.2vw,40px);line-height:1.15;color:var(--tinta);margin:0 0 16px}
+.lancamento-data{font-family:var(--sans);font-size:18px;color:var(--grafite);margin:0 0 8px}
+.lancamento-data strong{color:var(--tinta)}
+.lancamento-texto{font-family:var(--sans);font-size:16px;color:var(--texto);margin:0 0 28px}
+.lancamento-acoes{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.lancamento-contato{font-family:var(--sans);font-size:14px;color:var(--pedra);margin:0}
+.lancamento-contato a{color:var(--tinta)}
+.lancamento-news{margin:0 0 20px}
+.lancamento-news label{display:block;font-family:var(--sans);font-size:13px;font-weight:600;color:var(--tinta);margin-bottom:8px}
+.lancamento-news-linha{display:flex;flex-wrap:wrap;gap:8px}
+.lancamento-news input{flex:1 1 220px;min-height:48px;padding:0 14px;font:16px var(--sans);color:var(--grafite);background:#fff;border:1px solid var(--borda)}
+.lancamento-news input:focus{outline:2px solid var(--tinta);outline-offset:1px}
+.lancamento-news button{min-height:48px;cursor:pointer}
